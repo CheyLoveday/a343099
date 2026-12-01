@@ -7,13 +7,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 1890,
-      "sha256": "bf12aacb34fd26168aa613eb9d26089a094ad539cc83049c92d18b5d9a3548c8"
+      "bytes": 2078,
+      "sha256": "cca98cf4134db57b3b1bff0a5c20ea706a457369371ae18be98f39df28eae1b0"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1093,
-      "sha256": "cd72866d66649dae7895d445148f4ecdc6c95f7ca0da62787c940fd5a36fc5cd"
+      "bytes": 1149,
+      "sha256": "c393b52f45f036c29e4d0c06e7926de2c8ed5691135e60074cee1e5bb0075ec8"
     },
     {
       "path": "LICENSE",
@@ -42,13 +42,13 @@
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 8530,
-      "sha256": "80c7fd630c26a415d65f3ab44340d9c8a5ceaad4d7475b6d30a6909e9630df70"
+      "bytes": 9092,
+      "sha256": "c8e880ad38a2e454dcd4830e2bd4238391d3a271314d9082a82502b2fd084d6f"
     },
     {
       "path": "README.md",
-      "bytes": 2028,
-      "sha256": "077c2f2d3006d4a716bee46bb40dae9b0912777526295a35898a3965caa57a85"
+      "bytes": 2429,
+      "sha256": "83aafcb5e17661182cea80c28850ef57b455739ade398c3c079f19b75b343df8"
     },
     {
       "path": "REVIEW.md",
@@ -111,19 +111,39 @@
       "sha256": "1edab9437f939a6618d3015524caa42d987a0e887a670fd93ce3448249ea7448"
     },
     {
+      "path": "certificates/structural-audit/README.md",
+      "bytes": 1374,
+      "sha256": "65a2ad07a5f8731fc0d4da4a8c27d5d61cdb05528122578a27620a374525ab9a"
+    },
+    {
+      "path": "certificates/structural-audit/check.py",
+      "bytes": 4520,
+      "sha256": "113362400cb7e33ea06738318385b8d1b976d478edb7d5ba983ed36b7a401de7"
+    },
+    {
+      "path": "certificates/structural-audit/results.txt",
+      "bytes": 1228,
+      "sha256": "3ab69589a2fcffb621ab5cdb31bb4c2f9690e2b55139bd7b16f85ff317d216e5"
+    },
+    {
       "path": "paper/A343099.md",
-      "bytes": 18963,
-      "sha256": "ba3d6a6e2a73ce6ddb9277dcca3455fcabc0e602b21a65ebb062e6df3a5ec9d5"
+      "bytes": 22000,
+      "sha256": "46da2e5b75d271cb632a35d5161054ecb0327975f65e1cba889511d1732136f4"
     },
     {
       "path": "paper/A343099.pdf",
-      "bytes": 66614,
-      "sha256": "aabec832037f262a1573f05fab9d5ce36457972cb5402d44060f4f77685592c8"
+      "bytes": 72413,
+      "sha256": "2e00d0b5e8949317d5b1951eea767ef49cb42c25c8f270138218cdf3534d401d"
     },
     {
       "path": "paper/ASSURANCE.md",
       "bytes": 6055,
       "sha256": "cffbdf5c3fadf1493c4e39d0294ff8b377262a79684942e288ff5f45abda5f60"
+    },
+    {
+      "path": "paper/BUILD.md",
+      "bytes": 847,
+      "sha256": "3f811ee53dcc45180f5b3511ff119638142dcc74345fac024fda188b9ad7a366"
     },
     {
       "path": "paper/LAMPORT_PLUS.md",

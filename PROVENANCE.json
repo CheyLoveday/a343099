@@ -1,8 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": "https://github.com/CheyLoveday/formal-conjectures",
   "branch": "codex/a343099-completion",
-  "article_source_commit": "cecd04695dffa605f8eb385cd4bbb59f3891f724",
   "verified_source_commit": "e63e8dacfef0f8174da1fd636287931c26634dcb",
   "previous_publication_commit": "8f751e5ffa906d35a2b4fddbf52af26a2c793a67",
   "registration": {
@@ -255,6 +254,23 @@
     "repository": "https://github.com/CheyLoveday/a343099",
     "method": "GitHub release archived by Zenodo",
     "metadata": ".zenodo.json",
-    "prepared_packet_sha256": "e04ffd4fa98e2a501a86465089954a26f3711ab1382f1ef75f6eafd8d7350abb"
+    "v1_0_0_prepared_packet_sha256": "e04ffd4fa98e2a501a86465089954a26f3711ab1382f1ef75f6eafd8d7350abb"
+  },
+  "article_source": {
+    "path": "paper/A343099.md",
+    "repository": "https://github.com/CheyLoveday/a343099",
+    "v1_0_0_authoring_commit": "cecd04695dffa605f8eb385cd4bbb59f3891f724"
+  },
+  "previous_release": {
+    "version": "1.0.0",
+    "commit": "448313db9920b5476b3abdd45d1ca8398cf957c5",
+    "doi": "10.5281/zenodo.24732696"
+  },
+  "classical_replay": {
+    "entrypoint": "certificates/structural-audit/check.py",
+    "output": "certificates/structural-audit/results.txt",
+    "python": "3.12.3",
+    "pari_gp": "2.17.3",
+    "scope": "Bounded enumeration and class-group checks for the classical explanation"
   }
 }
