@@ -1,0 +1,260 @@
+{
+  "version": "1.0.0",
+  "repository": "https://github.com/CheyLoveday/formal-conjectures",
+  "branch": "codex/a343099-completion",
+  "article_source_commit": "cecd04695dffa605f8eb385cd4bbb59f3891f724",
+  "verified_source_commit": "e63e8dacfef0f8174da1fd636287931c26634dcb",
+  "previous_publication_commit": "8f751e5ffa906d35a2b4fddbf52af26a2c793a67",
+  "registration": {
+    "commit": "67bdb5b869f286a4459acd597ccc87ab04a6f6de",
+    "git_blob_sha1": "6dfed3675af86c6d6841a2676fbc66831d2e4665"
+  },
+  "donor": {
+    "commit": "f819bc658afbbdf8af8329decacc6335d1f13c9d",
+    "source_sha256": "06bef3c9cdbe956f4e1f6e138eec6f04f11bbfe3a6ff83bf0ed2e61e6766c22a"
+  },
+  "redistribution": {
+    "status": "AUTHOR_CONFIRMED",
+    "confirmed_on": "2026-12-01",
+    "scope": [
+      "A004432 spacing and comparison excerpts",
+      "copied A343099 registration"
+    ],
+    "notice": "NOTICE"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "dependencies": [
+    {
+      "url": "https://github.com/leanprover-community/plausible",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/aesop",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/quote4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/batteries",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.35.0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    }
+  ],
+  "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "odskills_commits": {
+    "odskills": "edf858c591df112883948c7121cf79a9cefaa49c",
+    "odskills-public": "6b9dbaa762a27e889798e5a7deefa27144c95f3d"
+  },
+  "source_archives": {
+    "candidate": {
+      "lean_files": 60,
+      "tar_sha256": "224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705",
+      "gzip_sha256": "06fc5fc4bca4f42fcfe303fa4999989e639d5f58af89e7d2e67ddcd7d26cfdce"
+    },
+    "reference": {
+      "lean_files": 62,
+      "tar_sha256": "9aa20beff584f396d5eaa9c3d3a025677d9941e0c4e51651023ecc205fdaa9a7",
+      "gzip_sha256": "0803b4a5af4f129721152fff759189d2fc99a45483303e474b1ca405c6e991aa"
+    }
+  },
+  "verification": {
+    "run_id": "1d349ad6bc204d10af2f657054f0400c",
+    "sandbox_id": "sb-01M8SH7DATVNJHTJRRT864517W",
+    "input_digest": "ecd57b9e10fa9c488ee82103e8f7ef308fd8720cc93ba874df5073a39eac247b",
+    "selection_sha256": "d81a1ee3c74afd35b31aa7ac38ebd88e47b62069923161ce366eb2a47fac752a",
+    "candidate_archive_sha256": "224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705",
+    "reference_archive_sha256": "9aa20beff584f396d5eaa9c3d3a025677d9941e0c4e51651023ecc205fdaa9a7",
+    "environment_digest": "3cd594fb399a49728757505c0ad8616b56e6e86b4bcbe375d0eeb51fc2e2e620",
+    "tool_identities_digest": "bc71b888449ae1966279a7b0e7bd1fdafc91d16cf7ccdd41585d30b7926f79ff",
+    "checker_outcomes": [
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker-paranoid",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "lean4lean",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "nanoda",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-leche",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-ron",
+        "returncode": 0,
+        "stage": "PASS"
+      }
+    ],
+    "coverage": {
+      "candidate_export_sha256": "148cb8180cc45feee7fc21db098000f8d188dcc287c86f8299ee3639ba102379",
+      "conflicting": [],
+      "extra": [],
+      "kind": "NATIVE_COVERAGE_V2",
+      "matches": true,
+      "missing": [],
+      "project_declarations": 1864,
+      "reference": {
+        "conflicting": [],
+        "extra": [],
+        "matches": true,
+        "missing": []
+      },
+      "reference_export_sha256": "1c459432d68632cb40d00822712e6084230e267241257948406d73811c5c86a6"
+    },
+    "all_exported_axioms_checked": true,
+    "exported_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "exported_units": 78901,
+    "targets": [
+      "A343099.solution",
+      "A343099PrimeMassRegistration.matches"
+    ],
+    "protected_definitions": [
+      "A343099.RegisteredSpec.IsSumThreeDistinctOddSquares",
+      "A343099.RegisteredSpec.exceptions",
+      "A343099.RegisteredSpec.MainType",
+      "A343099PrimeMassRegistration.IsSumThreeDistinctOddSquares",
+      "A343099PrimeMassRegistration.exceptions",
+      "A343099PrimeMassRegistration.Target"
+    ],
+    "comparison": "PASS",
+    "claim_disposition": null,
+    "run_completion": "COMPLETE",
+    "verification_verdict": "PASS",
+    "consumer_acceptance": "NOT_ASSERTED",
+    "native_cleanup": "CONFIRMED",
+    "modal_cleanup": "CONFIRMED",
+    "local_acceptance_errors": []
+  },
+  "portable_intent": {
+    "removed_field": "campaign_budget",
+    "original_sha256": "b7015d40751afe7729b4c9ff54f404e11d9615e4918f898b749bcb24197846dd"
+  },
+  "distribution": {
+    "repository": "https://github.com/CheyLoveday/a343099",
+    "method": "GitHub release archived by Zenodo",
+    "metadata": ".zenodo.json",
+    "prepared_packet_sha256": "e04ffd4fa98e2a501a86465089954a26f3711ab1382f1ef75f6eafd8d7350abb"
+  }
+}

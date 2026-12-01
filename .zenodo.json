@@ -1,0 +1,35 @@
+{
+  "title": "Three distinct odd squares through a single-circle prime bound",
+  "creators": [
+    {
+      "name": "Loveday, Chey G. A.",
+      "affiliation": "Overdog.ai Ltd, Colchester, England"
+    }
+  ],
+  "description": "<p>Every natural number congruent to 3 modulo 8 is a sum of three distinct positive odd squares apart from thirteen explicit exceptions. This derivation uses quaternion transport, a single-circle split-prime bound, an attributed determinant estimate and kernel-checked finite certification. The frozen Lean 4.35.0 proof passed all six odProof checkers on Modal, strict all-exported axiom auditing and protected comparison against the independently frozen registration. An ordinary corollary gives the equivalent triangular-number classification. Claim Closure and independent human review are outside the recorded run.</p><p>CC BY 4.0 covers the original manuscript, guides, finite audit data and authored evidence summaries. Apache 2.0 covers original code. Upstream materials retain the terms and attribution in the packet notices. See <a href=\"https://github.com/CheyLoveday/a343099/blob/v1.0.0/LICENSE\">component licences</a> and <a href=\"https://github.com/CheyLoveday/a343099/blob/v1.0.0/NOTICE\">notices</a>.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "other-open",
+  "related_identifiers": [
+    {
+      "identifier": "https://oeis.org/A343099",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/CheyLoveday/formal-conjectures/commit/e63e8dacfef0f8174da1fd636287931c26634dcb",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "additive number theory",
+    "sums of squares",
+    "triangular numbers",
+    "quaternions",
+    "formal verification",
+    "Lean 4",
+    "OEIS A343099"
+  ]
+}

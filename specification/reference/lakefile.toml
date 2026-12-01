@@ -1,0 +1,11 @@
+name = "a343099Handoff"
+defaultTargets = ["PrimeMassQualification"]
+
+[[lean_lib]]
+name = "PrimeMassQualification"
+roots = ["PrimeMassDensity", "A343099.Target", "PrimeMassFinite", "PrimeMassInputs", "PrimeMassComparison", "PrimeMassDeterminant", "PrimeMassPacking", "PT5QuaternionTarget", "PT2Normalize", "PT22", "PT21", "PT2Support", "QuatAPI", "PureNormForm", "PT4NonzeroCentralizer", "Transport", "PT5Arith", "TransportBoundaryCount", "SquarefreeBoundary", "SplitForm", "RootDensity", "FormReduction", "FiniteDensity", "CutoffJoin", "Closure", "NonsplitLift", "SignedRepresentation", "StatementAudit", "Assembly", "A343099.Arithmetic", "A343099.IssueReduction", "Coverage", "SplitLift", "PrimeNormTwo", "SquarefreeAssembly", "Constants", "OrderedEta", "PrimeTransportSeed", "LegendreThreeSquares", "PintzJoin", "PintzCutoff", "JacobiHyperbola", "JacobiAbel", "JacobiCharacter", "PeriodicSum", "HyperbolaError", "FiniteHyperbola", "FiniteConvolution", "RootLowerBridge", "Main", "Count", "RhoPow", "RhoPrime", "RhoBasic", "PrimePowerRoots", "QuadraticRootLift", "PrimeMassGeometry", "PrimeMassRegistered", "PrimeMassTarget", "IndependentRegisteredSpec", "IndependentRegisteredTarget"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
