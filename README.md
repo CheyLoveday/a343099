@@ -29,7 +29,9 @@ records both source identities, the full verification selection and exact depend
 
 Version 1.0.1 adds the classical explanation and its bounded replay. The
 carried-forward Lean assurance remains scoped to Theorem 1 and the frozen
-source. [Build the PDF](paper/BUILD.md) · [Current citation file](CITATION.cff)
+source. [v1.0.1 DOI `10.5281/zenodo.24733464`](https://doi.org/10.5281/zenodo.24733464) ·
+[v1.0.1 GitHub release](https://github.com/CheyLoveday/a343099/releases/tag/v1.0.1) ·
+[Citation file](CITATION.cff) · [Build the PDF](paper/BUILD.md)
 
 The published v1.0.0 archive contains the original manuscript and proof
 evidence. [v1.0.0 DOI `10.5281/zenodo.24732696`](https://doi.org/10.5281/zenodo.24732696) ·
