@@ -26,7 +26,10 @@ records both source identities, the full verification selection and exact depend
 
 ## Releases and citation
 
-The GitHub–Zenodo integration archives a tagged GitHub release and assigns
-its version DOI. The repository root contains the [archive metadata](.zenodo.json)
-and [citation file](CITATION.cff). [Component notices](NOTICE) identify the
-terms and redistribution scope of the included upstream material.
+Cite the v1.0.0 archive for the manuscript, proof, and verification evidence.
+[Version DOI `10.5281/zenodo.24732696`](https://doi.org/10.5281/zenodo.24732696) ·
+[GitHub release](https://github.com/CheyLoveday/a343099/releases/tag/v1.0.0) ·
+[Citation file](CITATION.cff)
+
+[Component notices](NOTICE) identify the terms and redistribution scope of
+the included upstream material.

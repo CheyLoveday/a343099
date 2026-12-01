@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the article for the mathematical exposition and the archived odProof run for the machine-checked result."
+message: "Cite the v1.0.0 archive for the article, proof, and verification evidence."
 type: software
 title: "A343099 prime-mass proof and verification evidence"
 authors:
@@ -7,12 +7,13 @@ authors:
     given-names: Chey G. A.
     affiliation: "Overdog.ai Ltd, Colchester, England"
 version: "1.0.0"
+doi: "10.5281/zenodo.24732696"
 repository-code: "https://github.com/CheyLoveday/a343099"
 license:
   - CC-BY-4.0
   - Apache-2.0
 abstract: >-
-  Release candidate containing the article, structured proof guide and
+  Release containing the article, structured proof guide and
   verification evidence for the classification of sums of three distinct
   positive odd squares in OEIS A343099. The licences identify the terms
   intended for the corresponding original contributions on publication.
@@ -26,4 +27,4 @@ preferred-citation:
       affiliation: "Overdog.ai Ltd, Colchester, England"
   year: 2026
   version: "1.0.0"
-  notes: "The GitHub release carries the version DOI once Zenodo ingests it."
+  doi: "10.5281/zenodo.24732696"
