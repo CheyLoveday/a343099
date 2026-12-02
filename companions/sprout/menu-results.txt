@@ -1,0 +1,13 @@
+H = 1, 2, 3, 4: direction counts [4, 8, 16, 24]
+Primitive boundary pairs through 100000000: 9073525
+limit | eligible | after H=1 | H=2 | H=3 | H=4
+1000000 | 47101 | 1152 | 118 | 15 | 10
+10000000 | 437052 | 5654 | 365 | 19 | 10
+100000000 | 4094446 | 31844 | 1264 | 23 | 10
+Height-four survivors at each displayed bound: 11 19 43 51 67 123 163 187 267 627
+All 624 admissible d from 11 through 4995 agree with literal residue search.
+d | a | b | least H | u | v | witness prime
+547 | 23 | 3 | 3 | 2 | 3 | 11
+175723 | 419 | 9 | 4 | 3 | -4 | 37
+36651283 | 3119 | 3669 | 4 | 3 | -4 | 197
+69634987 | 8203 | 1083 | 4 | 3 | -4 | 751
