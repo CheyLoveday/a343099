@@ -11,6 +11,9 @@ exceptions, 27 and 99. The height-four witness conjecture S8 remains open.
 - [Read the companion (PDF)](SPROUT.pdf). The nonsquarefree proof is on page 3,
   the two prediction theorems on pages 4–5, and S8 and the finite census on
   pages 6–7.
+- [Read the height-four witness analysis](height-four/README.md). It gives the
+  complete witnesses for all 13 bounded residual cores and the eight minimum
+  menus of new directions. S8 remains open.
 - [Edit the publication source (Pandoc Markdown)](SPROUT.md). The PDF is
   generated. Its document properties identify the source path, SHA-256 and
   build command.

@@ -1,0 +1,408 @@
+{
+  "baseline_commit": "2a5c97f81616d8127ba3480dd0a4132df6fc62eb",
+  "baseline_script_sha256": "015c8c695016a51c567aa1d082432969eaf520292ffe3520d7bf7d89271112b5",
+  "baseline_transcript_sha256": "e5a3f01e3ded0602abf20db44fb5a5c7a26000b8f495637fd9a059458c277a9e",
+  "baseline_assertions_and_transcript": "PASS",
+  "limit": 100000000,
+  "python_version": "3.12.3",
+  "core_residual_count": 13,
+  "residual_tuple_count": 61,
+  "height_four_unwitnessed": [
+    11,
+    19,
+    43,
+    51,
+    67,
+    123,
+    163,
+    187,
+    267,
+    627
+  ],
+  "prime_first_vs_factor_first_complete_sets": "PASS",
+  "compared_core_count": 24,
+  "known_witness_membership": "PASS",
+  "adverse_controls": [
+    "zero form",
+    "nonsplit prime",
+    "strict size equality"
+  ],
+  "core_roster": [
+    {
+      "core": 11,
+      "prime_factors": [
+        11
+      ],
+      "boundary_pairs": [
+        [
+          3,
+          1
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 19,
+      "prime_factors": [
+        19
+      ],
+      "boundary_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 43,
+      "prime_factors": [
+        43
+      ],
+      "boundary_pairs": [
+        [
+          5,
+          3
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 51,
+      "prime_factors": [
+        3,
+        17
+      ],
+      "boundary_pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 67,
+      "prime_factors": [
+        67
+      ],
+      "boundary_pairs": [
+        [
+          7,
+          3
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 123,
+      "prime_factors": [
+        3,
+        41
+      ],
+      "boundary_pairs": [
+        [
+          5,
+          7
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 163,
+      "prime_factors": [
+        163
+      ],
+      "boundary_pairs": [
+        [
+          1,
+          9
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 187,
+      "prime_factors": [
+        11,
+        17
+      ],
+      "boundary_pairs": [
+        [
+          5,
+          9
+        ],
+        [
+          13,
+          3
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 267,
+      "prime_factors": [
+        3,
+        89
+      ],
+      "boundary_pairs": [
+        [
+          5,
+          11
+        ],
+        [
+          13,
+          7
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 547,
+      "prime_factors": [
+        547
+      ],
+      "boundary_pairs": [
+        [
+          23,
+          3
+        ]
+      ],
+      "complete_tuple_count": 3,
+      "minimum_height": 3
+    },
+    {
+      "core": 627,
+      "prime_factors": [
+        3,
+        11,
+        19
+      ],
+      "boundary_pairs": [
+        [
+          7,
+          17
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          25,
+          1
+        ]
+      ],
+      "complete_tuple_count": 0,
+      "minimum_height": null
+    },
+    {
+      "core": 2347,
+      "prime_factors": [
+        2347
+      ],
+      "boundary_pairs": [
+        [
+          13,
+          33
+        ]
+      ],
+      "complete_tuple_count": 4,
+      "minimum_height": 4
+    },
+    {
+      "core": 5107,
+      "prime_factors": [
+        5107
+      ],
+      "boundary_pairs": [
+        [
+          65,
+          21
+        ]
+      ],
+      "complete_tuple_count": 3,
+      "minimum_height": 4
+    },
+    {
+      "core": 142123,
+      "prime_factors": [
+        142123
+      ],
+      "boundary_pairs": [
+        [
+          155,
+          243
+        ]
+      ],
+      "complete_tuple_count": 5,
+      "minimum_height": 4
+    },
+    {
+      "core": 161947,
+      "prime_factors": [
+        161947
+      ],
+      "boundary_pairs": [
+        [
+          235,
+          231
+        ]
+      ],
+      "complete_tuple_count": 4,
+      "minimum_height": 4
+    },
+    {
+      "core": 175723,
+      "prime_factors": [
+        175723
+      ],
+      "boundary_pairs": [
+        [
+          419,
+          9
+        ]
+      ],
+      "complete_tuple_count": 1,
+      "minimum_height": 4
+    },
+    {
+      "core": 6868843,
+      "prime_factors": [
+        6868843
+      ],
+      "boundary_pairs": [
+        [
+          1949,
+          1239
+        ]
+      ],
+      "complete_tuple_count": 4,
+      "minimum_height": 4
+    },
+    {
+      "core": 7292707,
+      "prime_factors": [
+        7292707
+      ],
+      "boundary_pairs": [
+        [
+          1103,
+          1743
+        ]
+      ],
+      "complete_tuple_count": 9,
+      "minimum_height": 4
+    },
+    {
+      "core": 7410187,
+      "prime_factors": [
+        7410187
+      ],
+      "boundary_pairs": [
+        [
+          2357,
+          963
+        ]
+      ],
+      "complete_tuple_count": 5,
+      "minimum_height": 4
+    },
+    {
+      "core": 9853603,
+      "prime_factors": [
+        9853603
+      ],
+      "boundary_pairs": [
+        [
+          3001,
+          651
+        ]
+      ],
+      "complete_tuple_count": 5,
+      "minimum_height": 4
+    },
+    {
+      "core": 36651283,
+      "prime_factors": [
+        36651283
+      ],
+      "boundary_pairs": [
+        [
+          3119,
+          3669
+        ]
+      ],
+      "complete_tuple_count": 3,
+      "minimum_height": 4
+    },
+    {
+      "core": 38609803,
+      "prime_factors": [
+        38609803
+      ],
+      "boundary_pairs": [
+        [
+          6211,
+          129
+        ]
+      ],
+      "complete_tuple_count": 8,
+      "minimum_height": 4
+    },
+    {
+      "core": 58876603,
+      "prime_factors": [
+        58876603
+      ],
+      "boundary_pairs": [
+        [
+          3875,
+          4683
+        ]
+      ],
+      "complete_tuple_count": 6,
+      "minimum_height": 4
+    },
+    {
+      "core": 69634987,
+      "prime_factors": [
+        69634987
+      ],
+      "boundary_pairs": [
+        [
+          8203,
+          1083
+        ]
+      ],
+      "complete_tuple_count": 4,
+      "minimum_height": 4
+    }
+  ],
+  "output_sha256": {
+    "residual.tsv": "2f38c5f67be818d0268bfa0c6d9352c6e45ac913c006242ee4a4ddaa80a729cb",
+    "witnesses.tsv": "b88da3a3e73e24db23bab9d4620ddea384ac6cd0a30280478209ab72ee1b2e26",
+    "incidence.tsv": "9655f2d7cdab7ca557f80a364df2ddfb70fa5130cbe19688355fcbd9df77beda",
+    "menus.json": "e504b5b695740880d862c484cfca242f43a5d79554590db129ae7e7f1013fa68"
+  }
+}
